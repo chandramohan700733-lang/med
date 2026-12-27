@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deep Pharmacy (Sample Demo)</title>
+<style>
+:root{--g:#08795a;--d:#073b2e;--m:#e4f6ee;--i:#183129;--l:#d3e7de}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:16px/1.6 system-ui,sans-serif;color:var(--i);background:#fff;overflow-wrap:anywhere}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2;color:var(--d)}
+h1{font-size:clamp(2.3rem,7vw,4.2rem)}h2{font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:20px}
+a{color:var(--g)}
+.w{max-width:1140px;margin:auto;padding:0 18px}
+section{padding:60px 0}.soft{background:var(--m)}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--l);z-index:9}
+header .w{display:flex;align-items:center;gap:12px;min-height:66px;flex-wrap:wrap}
+.logo{font:bold 1.25rem Georgia,serif;color:var(--d);text-decoration:none;margin-right:auto}
+nav{display:flex;gap:18px}nav a{text-decoration:none;color:var(--i)}
+.btn{display:inline-block;min-height:44px;padding:9px 20px;border-radius:30px;border:1.5px solid var(--g);background:var(--g);color:#fff;font:600 .95rem system-ui;cursor:pointer;text-decoration:none;transition:.2s}
+.btn:hover{background:var(--d);transform:translateY(-2px)}
+.alt{background:#fff;color:var(--g)}.alt:hover{color:#fff}
+#menu{display:none}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+.two{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:center}
+.card{border:1px solid var(--l);border-radius:18px;padding:20px;background:#fff}
+.hero{background:linear-gradient(135deg,var(--m),#fff)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.cross{width:min(100%,340px);aspect-ratio:1;margin:auto;border-radius:50% 50% 24px 50%;background:var(--d);display:grid;place-items:center;font-size:8rem}
+input,select{min-height:44px;padding:8px 12px;border:1px solid var(--l);border-radius:10px;font:inherit;max-width:100%;background:#fff;color:var(--i)}
+.ico{font-size:3rem;background:var(--m);border-radius:14px;text-align:center;padding:10px}
+.badge{display:inline-block;border-radius:20px;padding:2px 12px;font-size:.8rem;background:var(--m);color:var(--g)}
+.off{background:#fde8e6;color:#a32b20}
+dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px}dt{font-weight:600}
+details{border-bottom:1px solid var(--l);padding:14px 0}summary{cursor:pointer;font-weight:600;min-height:30px}
+.item{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 0;border-bottom:1px solid var(--l)}
+.item b{flex:1 1 180px}
+footer{background:var(--d);color:#fff;padding:36px 0 90px}footer h3,footer a{color:#fff}
+.float{position:fixed;right:14px;bottom:14px;z-index:8}
+#top{position:fixed;left:14px;bottom:14px;display:none;z-index:8}
+#qr{width:200px;min-height:200px;padding:10px;background:#fff;border:1px solid var(--l)}
+@media(max-width:850px){#menu{display:inline-block}header .wa{display:none}nav{display:none;width:100%;flex-direction:column;padding-bottom:14px}nav.open{display:flex}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#home">✚ Deep Pharmacy</a>
+<nav id="nav"><a href="#about">About</a><a href="#shop">Medicines</a><a href="#admin">Owner demo</a><a href="#qrs">QR</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<a class="btn wa" data-msg="Hello Deep Pharmacy">WhatsApp</a>
+<button class="btn alt" id="menu" aria-expanded="false">☰ Menu</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="w two">
+<div><span class="badge">SAMPLE DEMO</span>
+<h1>Better Care. Closer to Home.</h1>
+<p>Deep Pharmacy is your neighbourhood medical store for everyday health, personal care and first-aid needs.</p>
+<div class="row"><a class="btn" href="#shop">Explore Medicines</a><a class="btn alt" href="#contact">Contact Pharmacy</a></div>
+<p>✔ Registered pharmacist field &nbsp; ✔ Easy WhatsApp enquiry &nbsp; ✔ Availability shown</p></div>
+<div class="cross" role="img" aria-label="Pharmacy illustration">💊</div>
+</div></section>
+
+<section id="about"><div class="w two">
+<div><h2>Pharmacy information</h2><dl>
+<dt>Name</dt><dd>Deep Pharmacy (Sample)</dd>
+<dt>Address</dt><dd>[Shop no., Street, City, State, PIN]</dd>
+<dt>Contact</dt><dd>[+91 XXXXX XXXXX]</dd>
+<dt>Hours</dt><dd>Demo: 8:00 AM – 10:00 PM</dd>
+<dt>Drug licence no.</dt><dd>[DEMO-LICENCE-NUMBER]</dd>
+<dt>Pharmacist</dt><dd>[Pharmacist name]</dd>
+<dt>Registration no.</dt><dd>[DEMO-REG-NUMBER]</dd>
+<dt>Last stock update</dt><dd>[DD/MM/YYYY]</dd></dl></div>
+<div class="card soft"><h3>📍 Location</h3><p>Map placeholder: add the shop's Google Maps embed here.</p></div>
+</div></section>
+
+<section class="soft" id="shop"><div class="w">
+<h2>Medicines and health products</h2>
+<p>Sample catalogue. Prices are illustrative only.</p>
+<div class="row">
+<input id="q" type="search" placeholder="Search products" aria-label="Search products">
+<select id="cat" aria-label="Category"></select>
+<select id="sort" aria-label="Sort"><option value="">Featured</option><option value="az">Name A–Z</option><option value="lo">Price low to high</option><option value="hi">Price high to low</option></select>
+<button class="btn alt" id="reset">Reset</button></div>
+<div class="grid" id="list"></div>
+</div></section>
+
+<section id="why"><div class="w"><h2>Why choose Deep Pharmacy</h2><div class="grid">
+<div class="card"><h3>🏠 Close to home</h3><p>A local store you can visit or message.</p></div>
+<div class="card"><h3>💬 Quick enquiry</h3><p>Ask about stock before you travel.</p></div>
+<div class="card"><h3>🧾 Clear details</h3><p>Hours, licence and pharmacist fields in one place.</p></div>
+<div class="card"><h3>🤝 Customer support</h3><p>Message or call during store hours for stock and order questions.</p></div>
+</div></div></section>
+
+<section class="soft" id="admin"><div class="w"><h2>Owner dashboard preview</h2>
+<p>Front-end demo only: no secure owner login or cloud database sync yet. Changes are saved in this browser.</p>
+<div class="grid" id="stats" style="margin:18px 0"></div>
+<div class="card">
+<form class="row" id="add"><input id="n" required placeholder="Product name" aria-label="Product name"><input id="p" type="number" min="1" required placeholder="Sample price ₹" aria-label="Price"><select id="c" aria-label="New category"></select><button class="btn">Add product</button></form>
+<input id="aq" type="search" placeholder="Search dashboard" aria-label="Search dashboard">
+<div id="rows"></div></div></div></section>
+
+<section id="qrs"><div class="w two"><div><h2>Scan to visit pharmacy website</h2><p>Open your phone camera, point it at the code and tap the link.</p></div><div id="qr"></div></div></section>
+
+<section class="soft" id="faq"><div class="w"><h2>Frequently asked questions</h2>
+<details><summary>Is the shown stock live?</summary><p>No. This is sample data. Confirm stock and price with the pharmacy.</p></details>
+<details><summary>Can I order prescription medicines here?</summary><p>This demo takes no orders. Please visit the pharmacy with a valid prescription.</p></details>
+<details><summary>Does Enquire send a message automatically?</summary><p>No. It opens WhatsApp with a draft; you choose whether to send it.</p></details>
+</div></section>
+
+<section id="contact"><div class="w"><h2>Contact Deep Pharmacy</h2><p>Questions about availability? Message us on WhatsApp (demo number).</p><div class="row"><a class="btn wa" data-msg="Hello Deep Pharmacy, I have a question">Chat on WhatsApp</a></div></div></section>
+</main>
+<footer><div class="w"><h3>Deep Pharmacy</h3><p>Better Care. Closer to Home.</p>
+<details><summary>Privacy</summary><p>This demo collects no customer data on a server. Product edits stay in your browser. WhatsApp has its own privacy policy.</p></details>
+<details><summary>Disclaimer</summary><p>SAMPLE DEMO, not an operating pharmacy or medical service. No government approval or compliance is claimed. Confirm stock, prices and product details with the pharmacy.</p></details></div></footer>
+<a class="btn float wa" data-msg="Hello Deep Pharmacy">💬 WhatsApp</a>
+<button class="btn alt" id="top" aria-label="Back to top">↑</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+// OWNER: replace with your WhatsApp number (country code, digits only)
+const CONFIG={whatsapp:"910000000000"};
+const CATS={"General healthcare":"💊","Personal care":"🧴","Wellness":"🌿","First aid":"🩹","Medical devices":"🩺"};
+const seed=[["ORS Sachets",0,25],["Antiseptic Liquid",3,95],["Adhesive Bandages",3,40],["Cotton Roll",3,60],["Crepe Bandage",3,120],["Hand Sanitizer",1,80],["Sunscreen Lotion",1,299],["Gentle Soap",1,55],["Toothpaste",1,99],["Protein Powder",2,649],["Herbal Tea",2,180],["Digital Thermometer",4,220],["BP Monitor",4,1599],["Pulse Oximeter",4,899],["Face Masks",0,100],["Heating Pad",0,450]]
+.map((x,i)=>({id:i+1,n:x[0],c:Object.keys(CATS)[x[1]],p:x[2],a:i%6!==4}));
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>"&#"+m.charCodeAt(0)+";");
+const wa=m=>"https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(m);
+let items=seed;
+try{const s=JSON.parse(localStorage.getItem("deepPharmacy"));if(Array.isArray(s))items=s}catch(e){}
+function shop(){
+ const q=$("q").value.toLowerCase().trim(),c=$("cat").value,s=$("sort").value;
+ let l=items.filter(x=>x.n.toLowerCase().includes(q)&&(!c||x.c===c));
+ if(s)l.sort((a,b)=>s==="az"?a.n.localeCompare(b.n):s==="lo"?a.p-b.p:b.p-a.p);
+ $("list").innerHTML=l.map(x=>`<article class="card"><div class="ico">${CATS[x.c]}</div><h3>${esc(x.n)}</h3><p>${x.c}</p><p><b>₹${x.p}</b> <small>(illustrative)</small></p><span class="badge ${x.a?"":"off"}">${x.a?"Available":"Out of Stock"}</span><div class="row"><a class="btn" target="_blank" rel="noopener" href="${wa("Hello Deep Pharmacy, I want to enquire about "+x.n)}">Enquire</a></div></article>`).join("")||"<p>No products found. Try another name or press Reset.</p>";
+}
+function admin(){
+ const q=$("aq").value.toLowerCase(),av=items.filter(x=>x.a).length;
+ $("stats").innerHTML=[["Total products",items.length],["Available",av],["Out of stock",items.length-av]].map(x=>`<div class="card"><h2>${x[1]}</h2>${x[0]}</div>`).join("");
+ $("rows").innerHTML=items.filter(x=>x.n.toLowerCase().includes(q)).map(x=>`<div class="item" data-id="${x.id}"><b>${esc(x.n)} · ₹${x.p}</b><button class="btn alt" data-do="edit">Edit</button><button class="btn alt" data-do="toggle">${x.a?"Available":"Out of Stock"}</button><button class="btn alt" data-do="del">Delete</button></div>`).join("")||"<p>No products. Add one above.</p>";
+}
+function save(){try{localStorage.setItem("deepPharmacy",JSON.stringify(items))}catch(e){}shop();admin()}
+const opts=Object.keys(CATS).map(c=>`<option>${c}</option>`).join("");
+$("cat").innerHTML='<option value="">All categories</option>'+opts;$("c").innerHTML=opts;
+["q","cat","sort"].forEach(i=>$(i).oninput=shop);$("aq").oninput=admin;
+$("reset").onclick=()=>{$("q").value=$("cat").value=$("sort").value="";shop()};
+$("add").onsubmit=e=>{e.preventDefault();const n=$("n").value.trim();if(!n)return;items.push({id:Date.now(),n,c:$("c").value,p:+$("p").value,a:true});e.target.reset();save()};
+$("rows").onclick=e=>{const b=e.target.dataset.do;if(!b)return;const id=+e.target.parentNode.dataset.id,x=items.find(i=>i.id===id);
+ if(b==="toggle")x.a=!x.a;
+ if(b==="del"){if(!confirm("Delete "+x.n+"?"))return;items=items.filter(i=>i!==x)}
+ if(b==="edit"){const n=prompt("Product name",x.n);if(n===null)return;const p=prompt("Sample price ₹",x.p);if(p===null)return;if(n.trim())x.n=n.trim();if(+p>0)x.p=+p}
+ save()};
+document.querySelectorAll(".wa").forEach(a=>{a.href=wa(a.dataset.msg);a.target="_blank";a.rel="noopener"});
+$("menu").onclick=()=>$("menu").setAttribute("aria-expanded",$("nav").classList.toggle("open"));
+$("nav").onclick=()=>{$("nav").classList.remove("open");$("menu").setAttribute("aria-expanded",false)};
+$("top").onclick=()=>scrollTo({top:0});
+onscroll=()=>$("top").style.display=scrollY>500?"block":"none";
+if(location.protocol.startsWith("http")&&window.QRCode)new QRCode($("qr"),{text:location.href.split("#")[0],width:178,height:178});
+else $("qr").textContent="QR code appears after the website is published online (for example on GitHub Pages).";
+shop();admin();
+</script>
+</body>
+</html>
